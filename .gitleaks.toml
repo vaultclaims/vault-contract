@@ -1,0 +1,11 @@
+[extend]
+useDefault = true
+
+# This exact public SHA-256 is the token CPI source digest in release.json.
+# Keep both the path and digest match: no credential file or rule is disabled.
+[[allowlists]]
+description = "Recorded token_cpi.rs source checksum"
+targetRules = ["generic-api-key"]
+condition = "AND"
+paths = ['''(^|/)programs/vault-nft/release\.json$''']
+regexes = ['''^2889a551f466ff6ed280e95cd0f64cfb5970154713c9a402ffabb9f3732a59d8$''']

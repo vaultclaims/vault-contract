@@ -1,0 +1,12 @@
+[toolchain]
+anchor_version = "0.31.1"
+[features]
+resolution = true
+skip-lint = false
+[programs.localnet]
+vault_nft = "8cF3oa2vJt6xf65t1vGaDi7DUpA2QPALVLWaGFCMdDtN"
+[programs.mainnet]
+vault_nft = "8cF3oa2vJt6xf65t1vGaDi7DUpA2QPALVLWaGFCMdDtN"
+[provider]
+cluster = "Localnet"
+wallet = "~/.config/solana/id.json"

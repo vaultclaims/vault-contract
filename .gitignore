@@ -1,0 +1,37 @@
+# Local credentials and wallet material
+.env
+.env.*
+*.env
+keys/
+.keys/
+secrets/
+.secrets/
+*keypair*.json
+*secret*.json
+*credential*.json
+id.json
+*.pem
+*.key
+*.p12
+*.pfx
+.config/solana/
+
+# Build outputs and local tooling
+target/
+node_modules/
+.anchor/
+.deploy/
+.tmp/
+.vercel/
+.openai/
+test-ledger/
+*.so
+*.log
+__pycache__/
+
+# Editor and operating-system files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo

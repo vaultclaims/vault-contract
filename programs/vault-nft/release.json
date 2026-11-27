@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "name": "vault_nft",
+  "version": "0.2.0",
+  "network": "mainnet-beta",
+  "programId": "8cF3oa2vJt6xf65t1vGaDi7DUpA2QPALVLWaGFCMdDtN",
+  "configAddress": "HyAdU1dY7ezLdUW1Re1uNRLGVrn87XV2XBcHFtbGhHFo",
+  "programDataAddress": "AjhsUkuBo5CARuKfqLoKH4LNAN9kJGVi6WM51cetHMZQ",
+  "loader": "BPFLoaderUpgradeab1e11111111111111111111111",
+  "artifact": {
+    "name": "vault_nft.so",
+    "bytes": 336888,
+    "sha256": "6ec1f50c6d47f3b5ffc9ed07e5d742eca4313390c5624586d41f714561bc2ab7"
+  },
+  "toolchain": {
+    "anchor": "0.31.1",
+    "cargoBuildSbf": "4.2.0",
+    "platformTools": "v1.56",
+    "architecture": "v3",
+    "deploymentCli": "4.4.1"
+  },
+  "sourceSha256": {
+    "programs/vault-nft/Cargo.toml": "d1b703d247358e5dabb8e74fd7c2aa08d33910285b84a58208339bbfcd7d73dc",
+    "programs/vault-nft/Cargo.lock": "b224645125c674a31fe0ece1445e5e69f6681e528d7dc462e07868a5a25e0cd6",
+    "programs/vault-nft/Anchor.toml": "8f5958054ad37fdb54065adb22f03fe5445691758a555e84c8771dad3fec754b",
+    "programs/vault-nft/src/core_cpi.rs": "5d305bbe66e2398341e77840731777b5af7bfe530143591f2d93135ca1f2d952",
+    "programs/vault-nft/src/lib.rs": "dd344954e3ba2a168332327a1e11e4c9e16b7b7549bf12d8509e21aa78d138df",
+    "programs/vault-nft/src/loader_state.rs": "832220d84631bea9ccd80a7716d6c4d52c0e758ca18bd3c688ae5f2b1b2e7c43",
+    "programs/vault-nft/src/token_cpi.rs": "2889a551f466ff6ed280e95cd0f64cfb5970154713c9a402ffabb9f3732a59d8"
+  }
+}
